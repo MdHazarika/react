@@ -1,0 +1,75 @@
+.all-hotels {
+  padding: 40px;
+  background: #f8f9fb;
+  min-height: 100vh;
+}
+
+.all-hotels h1 {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+/* 🔍 Controls */
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.controls input {
+  padding: 10px;
+  width: 250px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.controls select {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+/* 🏨 Grid */
+.hotel-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+/* 🏨 Card */
+.hotel-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.hotel-card:hover {
+  transform: translateY(-6px);
+}
+
+.hotel-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.hotel-info {
+  padding: 15px;
+}
+
+.hotel-info h3 {
+  margin: 0;
+}
+
+.hotel-info p {
+  margin: 5px 0;
+  color: #555;
+}
+
+.hotel-info span {
+  color: #ff9800;
+}

@@ -1,0 +1,29 @@
+.details-page {
+  display: flex;
+  gap: 30px;
+  padding: 40px;
+}
+
+.details-img {
+  width: 50%;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.details-info {
+  flex: 1;
+}
+
+.book-btn {
+  margin-top: 20px;
+  padding: 12px 20px;
+  background: #ff5a5f;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.book-btn:hover {
+  background: #e04848;
+}
